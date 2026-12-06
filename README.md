@@ -15,7 +15,7 @@
 ## 目录
 
 - `desktop/__init__.py`
-- `desktop/clipfmt.py`：15 个待实现函数，当前全部抛出 `NotImplementedError`
+- `desktop/clipfmt.py`：15 个函数已实现（六条修复 + 九个流水线入口）
 - `tests/test_clipfmt.py`：15 个参数化用例
 - `conftest.py`：把仓库根目录加入 `sys.path`
 
@@ -25,4 +25,4 @@
 python -m pytest -q
 ```
 
-初始状态：15 个用例全部失败。
+当前状态：15 个用例全部通过。
